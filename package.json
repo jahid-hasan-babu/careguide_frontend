@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "node init && next dev -p 3000",
-    "build": "node init && next build",
-    "start": "node init && next start -p 3000",
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
     "lint": "oxlint src",
     "docker:build": "docker build -t careguide-frontend:latest .",
     "docker:run": "docker run -p 3000:3000 careguide-frontend:latest",
